@@ -1,0 +1,47 @@
+use App\Http\Controllers\ReviewController;
+
+Route::middleware('auth')->group(function () {
+    Route::post('/equipment/{id}/review', [ReviewController::class, 'store'])->name('review.store');
+    Route::post('/review/{id}/update', [ReviewController::class, 'update'])->name('review.update');
+    Route::delete('/review/{id}/delete', [ReviewController::class, 'destroy'])->name('review.delete');
+});
+
+perubahan
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+
+class EnsureUserIsVerified
+{
+    public function handle(Request $request, Closure $next)
+    {
+        // ⚡ Jangan simpan redirect kalau sedang di halaman complete-profile
+        if ($request->routeIs('user.complete-profile') ||
+            $request->routeIs('user.complete-profile.store')) {
+            return $next($request);
+        }
+
+        // ⚡ Jika user belum verifikasi
+        if (Auth::check() && !Auth::user()->is_verified) {
+
+            // Simpan halaman tujuan sebelum mental
+            session(['redirect_after_verify' => url()->current()]);
+
+            return redirect()
+                ->route('user.complete-profile')
+                ->with('warning', 'Lengkapi data diri terlebih dahulu.');
+        }
+
+        return $next($request);
+    }
+    
+}
+
+
+runing port lokal : php artisan serve --host=0.0.0.0 --port=8000
+port sisrek : python -m uvicorn app_ml:app --reload --port 8001
+

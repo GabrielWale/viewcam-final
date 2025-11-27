@@ -1,0 +1,12 @@
+query,intent
+"Aku mau kamera untuk vlog","vlog"
+"Saya ingin kamera untuk video","vlog"
+"Butuh kamera buat shooting","vlog"
+"Saya butuh kamera untuk foto landscape","landscape"
+"Aku mau kamera buat alam dan pemandangan","landscape"
+"Rekomendasi kamera buat malam dong","low_light"
+"Aku mau kamera yang bagus di kondisi gelap","low_light"
+"Saya cari kamera murah","budget"
+"Kamera dengan harga di bawah 10 juta","budget"
+"Rekomendasi kamera ringan untuk jalan-jalan","travel"
+"Aku mau kamera buat liburan","travel"

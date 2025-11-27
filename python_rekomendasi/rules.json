@@ -1,0 +1,52 @@
+[
+    {
+        "rule": "foto landscape",
+        "keywords": [
+            "landscape",
+            "alam",
+            "gunung",
+            "pemandangan"
+        ],
+        "rekomendasi": [
+            "Sony A6400",
+            "Canon M50 Mark II"
+        ]
+    },
+    {
+        "rule": "foto low light",
+        "keywords": [
+            "malam",
+            "gelap",
+            "low light"
+        ],
+        "rekomendasi": [
+            "Sony A7S III",
+            "Canon R6"
+        ]
+    },
+    {
+        "rule": "video shooting",
+        "keywords": [
+            "video",
+            "shooting",
+            "vlog"
+        ],
+        "rekomendasi": [
+            "Sony ZV-E10",
+            "Panasonic Lumix G85"
+        ]
+    },
+    {
+        "rule": "budget rendah",
+        "keywords": [
+            "murah",
+            "budget kecil",
+            "dibawah",
+            "low budget"
+        ],
+        "rekomendasi": [
+            "Canon M10",
+            "Sony A5000"
+        ]
+    }
+]
